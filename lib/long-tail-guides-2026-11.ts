@@ -301,4 +301,81 @@ export const NOVEMBER_2026_LONG_TAIL_GUIDES: readonly LongTailGuide[] = [
     relatedSlugs: ["neumaticos-m-s-3pmsf-sirven-sin-cadenas"],
     sources: [SOURCES.raceTpms, SOURCES.raceTpmsLight, SOURCES.euRoadworthiness],
   },
+  {
+    slug: "como-descongelar-parabrisas-coche",
+    query: "¿Cómo descongelo el parabrisas del coche sin dañarlo?",
+    cluster: "Nieve y cadenas",
+    hub: HUBS.snow,
+    seoTitle: "Cómo descongelar el parabrisas sin agua caliente",
+    description:
+      "Cómo quitar el hielo del parabrisas en pocos minutos sin agua caliente ni rascar a lo bruto, qué hacer con limpiaparabrisas y cerraduras y cómo evitar que se congele.",
+    directAnswer:
+      "Arranca el motor, pon la climatización en el modo de desempañado del parabrisas con el aire exterior y la luneta térmica, y mientras se calienta rocía un descongelante en espray o una mezcla de dos partes de alcohol isopropílico por una de agua. Retira el hielo ablandado con un rascador de plástico, sin rascar las juntas, y no arranques hasta ver con claridad por todos los cristales y espejos. No eches agua caliente: el cambio brusco de temperatura puede agrietar un parabrisas que ya tenga un impacto.",
+    updatedAt: "2026-12-17",
+    sections: [
+      {
+        title: "Paso a paso",
+        paragraphs: [
+          "Con una capa fina de escarcha, la calefacción y un rascador bastan en pocos minutos. Con hielo grueso, el descongelante ahorra tiempo y evita forzar el cristal.",
+        ],
+        list: [
+          "Comprueba que los limpiaparabrisas no están pegados al cristal antes de accionarlos: si lo están, el motor puede dañarse o la goma romperse.",
+          "Arranca y selecciona desempañado del parabrisas, aire exterior y luneta térmica; el aire acondicionado, si lo tienes, seca el ambiente.",
+          "Rocía descongelante de arriba abajo y espera un minuto.",
+          "Rasca con un rascador de plástico en un ángulo bajo, sin pasar por las juntas de goma.",
+          "Limpia también lunas laterales, luneta, espejos, faros y matrícula.",
+          "No inicies la marcha hasta tener visibilidad completa.",
+        ],
+      },
+      {
+        title: "Lo que no conviene hacer",
+        paragraphs: [
+          "El agua caliente es la tentación más común y la peor idea: un cristal a varios grados bajo cero se dilata de forma desigual y un pequeño impacto puede convertirse en una grieta. Además, el agua se vuelve a congelar en segundos sobre el cristal frío y en el suelo.",
+          "Tampoco uses tarjetas de crédito, cuchillos o rascadores metálicos, que rayan el vidrio, ni dejes el coche en marcha sin vigilancia para que se caliente solo.",
+        ],
+      },
+      {
+        title: "Cómo evitar que se congele",
+        paragraphs: [
+          "Una funda o una manta de parabrisas sujeta con las puertas evita el problema casi por completo. Si duermes en la calle, aparca con el morro hacia el este si puedes, para que el sol de la mañana ayude.",
+          "Rellena el depósito del lavaparabrisas con un líquido con anticongelante apto para la temperatura de tu zona: el agua sola se congela en el depósito y en los tubos, y puede romperlos.",
+        ],
+        list: [
+          "Funda o cartón sobre el parabrisas, sujeto con las puertas.",
+          "Líquido lavaparabrisas con anticongelante, no agua sola.",
+          "Limpiaparabrisas levantados o protegidos si se prevé helada fuerte.",
+          "Un rascador y un espray descongelante en la guantera, no en el maletero cerrado con hielo.",
+        ],
+      },
+    ],
+    safety: [
+      "Circular sin visibilidad completa es peligroso y sancionable: el Reglamento General de Circulación exige que la superficie acristalada permita una visibilidad diáfana.",
+      "No dejes el motor en marcha en un garaje cerrado mientras se descongela: los gases de escape se acumulan.",
+      "El primer tramo, más despacio: si el cristal estaba helado, la calzada probablemente también.",
+    ],
+    whenWorkshop: [
+      "El parabrisas tiene un impacto o una grieta que ha crecido con el frío.",
+      "La luneta térmica o el desempañador no calientan.",
+      "El motor del limpiaparabrisas hace ruido o no se mueve tras una helada.",
+    ],
+    faqs: [
+      {
+        question: "¿Sirve el vinagre o la sal para descongelar el parabrisas?",
+        answer:
+          "No conviene. La sal es corrosiva para la carrocería y puede rayar el cristal, y el vinagre deja restos y puede dañar las gomas. Es mejor un descongelante comercial o una mezcla de alcohol isopropílico y agua.",
+      },
+      {
+        question: "¿Cuánto tarda en descongelarse con la calefacción?",
+        answer:
+          "Depende del espesor del hielo y del coche: con escarcha fina, unos minutos; con hielo grueso, bastante más. Combinar calefacción, descongelante y rascador es lo más rápido.",
+      },
+      {
+        question: "¿Qué hago si la cerradura de la puerta está congelada?",
+        answer:
+          "Usa un descongelante de cerraduras o calienta la llave metálica con un mechero unos segundos e introdúcela con cuidado. No eches agua caliente: volverá a congelarse dentro. Si tienes otra puerta o el portón, prueba a entrar por ahí.",
+      },
+    ],
+    relatedSlugs: ["como-poner-cadenas-nieve-coche", "neumaticos-m-s-3pmsf-sirven-sin-cadenas"],
+    sources: [SOURCES.winterSupplement, SOURCES.circulationRules],
+  },
 ];
