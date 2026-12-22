@@ -246,7 +246,7 @@ const BASE_LONG_TAIL_GUIDES = [
       title: "Batería, alternador o motor de arranque",
       href: "/diagnostico/bateria-alternador-motor-arranque",
     },
-    seoTitle: "Arranca con pinzas y vuelve a fallar: causas",
+    seoTitle: "Arranca con pinzas pero luego no: ¿batería o alternador?",
     description:
       "Arrancar con pinzas no identifica la avería. Aprende a diferenciar batería descargada, batería degradada, carga insuficiente y alternador.",
     directAnswer:
@@ -339,7 +339,7 @@ const BASE_LONG_TAIL_GUIDES = [
       title: "Batería que se descarga con el coche parado",
       href: "/diagnostico/bateria-se-descarga-coche-parado",
     },
-    seoTitle: "La batería se descarga en varios días: causas",
+    seoTitle: "Se descarga la batería del coche en 2 días: causas",
     description:
       "Diferencia batería degradada, trayectos cortos y consumo parásito cuando el coche pierde la carga después de permanecer aparcado.",
     directAnswer:

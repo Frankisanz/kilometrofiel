@@ -100,7 +100,7 @@ export const winterAndPaperworkArticles: readonly Article[] = [
     category: "itv-normativa",
     title:
       "Nieve en la carretera: niveles de la DGT, cadenas, fundas y neumáticos de invierno",
-    seoTitle: "Niveles de nieve DGT 2026: cadenas y neumáticos de invierno",
+    seoTitle: "Cuándo es obligatorio usar cadenas: niveles de nieve DGT",
     description:
       "Qué significan los nuevos estados amarillo, naranja, rojo y negro de la DGT para la campaña 2026-2027, cuándo son obligatorias las cadenas, si valen las fundas textiles y los neumáticos de invierno, y los tramos donde se prohíben las cadenas.",
     eyebrow: "Normativa · Invierno 2026-2027",
