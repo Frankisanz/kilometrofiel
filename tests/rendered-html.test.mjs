@@ -64,7 +64,7 @@ test("renders the finished Spanish homepage with core SEO and AdSense script", a
   assert.match(output, /application\/ld\+json/i);
   assert.match(
     output,
-    /href="https:\/\/www\.kilometrofiel\.es\/manifest\.webmanifest"/i,
+    /<link rel="manifest" href="\/manifest\.webmanifest"/i,
   );
   assert.match(
     output,
